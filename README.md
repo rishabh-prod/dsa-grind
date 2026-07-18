@@ -9,24 +9,24 @@ There's no fixed folder list — create a topic folder the first time you solve 
 Inside a topic folder, one file (or subfolder) per problem, named:
 
 ```
-NNN-problem-slug.ext
+NNN-ProblemSlug.java
 ```
 
-`NNN` is the LeetCode problem number, `problem-slug` is the kebab-case title, `.ext` is whatever language the course uses (`.py`, `.java`, `.cpp`, `.js`, etc.). Example:
+`NNN` is the LeetCode problem number, `ProblemSlug` is the PascalCase title (matches Java's one-public-class-per-file convention). Example:
 
 ```
-arrays/001-two-sum.py
-trees/104-maximum-depth-of-binary-tree.py
+arrays/001-TwoSum.java
+trees/104-MaximumDepthOfBinaryTree.java
 ```
 
-If a problem needs notes beyond code (approach, complexity, edge cases), add a matching `.md` file: `001-two-sum.md`.
+If a problem needs notes beyond code (approach, complexity, edge cases), add a matching `.md` file: `001-TwoSum.md`.
 
-`templates/solution_template.py` has the boilerplate used for each new solution file (problem link, approach note, complexity, code, quick test).
+`templates/SolutionTemplate.java` has the boilerplate used for each new solution file (problem link, approach note, complexity, code, quick test). Copy it and rename the public class to match the file name.
 
 ## Workflow
 
 1. Solve the problem on LeetCode first. Don't paste in a solution you haven't gotten to work there.
-2. Copy the accepted solution into the right topic folder (create the folder if this is the first problem for that topic). Start from `templates/solution_template.py` if you want the structure (problem link / approach / complexity / code).
+2. Copy the accepted solution into the right topic folder (create the folder if this is the first problem for that topic). Start from `templates/SolutionTemplate.java` if you want the structure (problem link / approach / complexity / code).
 3. Update `PROGRESS.md` — add a row for the problem.
 4. Commit **one problem per commit**, message format:
 
